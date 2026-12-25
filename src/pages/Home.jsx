@@ -11,6 +11,8 @@ import {
   Linkedin,
   Mail,
 } from "lucide-react";
+import AssetLab from "../components/AssetLab";
+import { assetsUrl } from "../content/assets";
 import { projects } from "../content/projects";
 import { timeline } from "../content/timeline";
 import { useSeoMeta } from "../hooks/useSeoMeta";
@@ -695,6 +697,14 @@ function Home() {
         <QuoteSection />
         <Services />
         <Projects />
+        <AssetLab
+          action={(
+            <a className="mp-pill mp-pill-light" href={assetsUrl} target="_blank" rel="noreferrer">
+              Open the Series
+              <CtaArrow />
+            </a>
+          )}
+        />
         <TemplateLibrary />
         <Testimonials />
         <Thoughts />

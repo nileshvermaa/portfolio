@@ -62,6 +62,7 @@ All portfolio data lives in `src/content/`:
 | File | What it controls |
 |---|---|
 | `projects.js` | Project cards (Projects page) |
+| `assets.js` | Address of the 3D asset series (its list is `dist/catalog.json` on the `3d-assets` branch of website-templates) |
 | `skills.js` | Skills grid (About page) |
 | `timeline.js` | Career / education timeline |
 | `currently.js` | "Currently" widget on the home sidebar |
