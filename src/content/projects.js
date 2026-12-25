@@ -14,6 +14,40 @@
 
 export const projects = [
   {
+    slug: "plot-studio",
+    title: "Plot Studio",
+    filename: "plot-studio.app",
+    description:
+      "An architectural planner in the browser for homes, offices, shops and towers. Start from a floor plan, change anything, and walk through it in 3D.",
+    details: `Plot Studio takes a building from floor plan to walk-through with nothing to install:
+- Start from 20 finished plans, from a studio flat to an office tower, or from an empty sheet.
+- Draw walls, doors, windows and curtains to true dimensions, across several floors.
+- Furnish with 260 elements that can be resized and recoloured.
+- Edit in plan or in 3D: both show the same model, so a change in one appears in the other.
+- Export to PDF, DXF, SVG, PNG, GLB and CSV, or share the drawing as a link.`,
+    link: "https://github.com/nileshvermaa/website-templates/tree/commercial-space-planner",
+    demo: "https://nileshvermaa.github.io/website-templates/commercial-space-planner/",
+    tech: ["React", "TypeScript", "Three.js"],
+    image: "/projects/plot-studio.webp",
+    accordionItems: [
+      {
+        title: "One model, two views",
+        content:
+          "The plan and the 3D scene are drawn from the same data. Walk mode puts you inside the building at any point.",
+      },
+      {
+        title: "Checks and costs",
+        content:
+          "Rule-of-thumb checks cover room sizes, daylight, door swings and escape distance. Room, door and window schedules feed a budget with rates you can change.",
+      },
+      {
+        title: "Private by default",
+        content:
+          "Projects are saved in the browser and nothing is uploaded. Every 3D element is generated in code.",
+      },
+    ],
+  },
+  {
     slug: "3d-website-assets",
     title: "3D Website Assets",
     filename: "3d-assets.html",
