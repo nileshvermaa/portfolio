@@ -1,7 +1,7 @@
 // Rendered as `ls -la /skills/` on the About page.
 export const skills = [
-  { name: "aws.sh", size: 9001, perms: "-rwxr-xr-x", category: "cloud" },
-  { name: "gcp.sh", size: 7400, perms: "-rwxr-xr-x", category: "cloud" },
+  { name: "gcp.sh", size: 9001, perms: "-rwxr-xr-x", category: "cloud" },
+  { name: "aws.sh", size: 7400, perms: "-rwxr-xr-x", category: "cloud" },
   { name: "azure.sh", size: 6800, perms: "-rwxr-xr-x", category: "cloud" },
   { name: "kubernetes.ko", size: 8400, perms: "-rwxr-xr-x", category: "container" },
   { name: "docker.sock", size: 5120, perms: "-rwxr-xr-x", category: "container" },

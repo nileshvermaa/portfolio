@@ -6,7 +6,7 @@ const LINES = [
   { t: "NILESH.SYS BIOS v4.0.1  —  Cloud Architecture Edition", c: "title" },
   { t: "Copyright (C) 1998-2026 Nilesh Verma. All Rights Reserved.", c: "dim" },
   { t: "", c: "gap" },
-  { t: "Processor : Cloud Specialist / Solutions Architect @ Niveus Solutions" },
+  { t: "Processor : GCP Cloud Solution Architect @ Niveus Solutions" },
   { t: "Memory    : 9001 MB Extended  OK", c: "ok" },
   { t: "Drives    : /dev/aws  /dev/gcp  /dev/azure  OK", c: "ok" },
   { t: "", c: "gap" },

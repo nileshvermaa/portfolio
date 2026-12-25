@@ -2,7 +2,7 @@
 export const currently = {
   reading: "Designing Data-Intensive Applications — Martin Kleppmann",
   learning: "Advanced GCP networking & shared-VPC patterns",
-  building: "Multi-cloud landing zones for Niveus customers",
+  building: "Google Cloud landing zones for Niveus customers",
   listening: "lofi.cafe / synthwave radio",
   location: "India",
 };

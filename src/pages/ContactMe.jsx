@@ -82,7 +82,7 @@ const SocialBtn = ({ href, icon: Icon, label }) => (
 const ContactMe = () => {
   useSeoMeta({
     title: "Contact",
-    description: "Send a message to Nilesh Verma — Cloud Specialist / Solutions Architect. Get in touch via the retro compose window.",
+    description: "Send a message to Nilesh Verma — GCP Cloud Solution Architect. Get in touch via the retro compose window.",
     path: "/contact",
   });
   const [form, setForm] = useState(EMPTY);

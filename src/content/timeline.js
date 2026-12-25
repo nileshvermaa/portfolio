@@ -1,13 +1,12 @@
-// Timeline entries — newest first. Original entries preserved verbatim;
-// the Niveus entry is added as the most recent role per migration spec.
+// Timeline entries — newest first. Figures come from the résumé.
 
 export const timeline = [
   {
     date: "2026-XX-XX",
     year: "2026 - Present",
-    title: "Cloud Specialist – Niveus Solutions",
+    title: "GCP Cloud Solution Architect – Niveus Solutions",
     description:
-      "Solutions Architect track: designing multi-cloud landing zones, IaC platforms, and migration playbooks for enterprise customers.",
+      "Designing Google Cloud solutions for enterprise customers: from requirements and scoping to landing zones, IaC platforms, and migration playbooks.",
     type: "work",
     severity: "MILESTONE",
   },
@@ -23,7 +22,7 @@ export const timeline = [
     date: "2023-01-01",
     year: "2023 - 2026",
     title: "DevOps Engineer – Cloudframe",
-    description: "Led deployments with Jenkins, Docker, and Azure.",
+    description: "Cut deployments from 45 to under 18 minutes with Jenkins and Docker, and architected CodeNavigator to track 10M+ metrics a month at sub-200 ms.",
     type: "work",
     severity: "INFO",
   },

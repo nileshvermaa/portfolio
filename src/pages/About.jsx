@@ -43,7 +43,7 @@ const CertBox = ({ cert }) => (
 const About = () => {
   useSeoMeta({
     title: "About",
-    description: "About Nilesh Verma — background, skills, certifications, and contact info for this Cloud Specialist / Solutions Architect.",
+    description: "About Nilesh Verma — background, skills, certifications, and contact info for this GCP Cloud Solution Architect.",
     path: "/about",
   });
   return (
@@ -89,7 +89,7 @@ const About = () => {
               </div>
 
               <div className="text-retro-fg-dim">
-                Cloud Specialist / Solutions Architect @ Niveus Solutions
+                GCP Cloud Solution Architect @ Niveus Solutions
               </div>
             </div>{/* end name+role flex child */}
           </div>{/* end photo+name flex row */}
@@ -102,8 +102,9 @@ const About = () => {
           </p>
 
           <p className="text-retro-fg leading-relaxed max-w-2xl">
-            Currently helping Niveus Solutions deliver cloud transformation
-            initiatives for enterprise customers across AWS, GCP, and Azure.
+            At Niveus Solutions I design Google Cloud solutions for enterprise
+            customers: turning requirements into scoped architectures, landing
+            zones, and migration plans, with AWS and Azure where they fit.
             My background spans CI/CD automation, containerization, IaC, and
             full-stack development — giving me a holistic view from code to
             infrastructure.
@@ -113,8 +114,8 @@ const About = () => {
             <div className="text-retro-fg-dim mb-1">## Background</div>
             <ul className="space-y-1 text-retro-fg">
               {[
-                ["⚙", "Cloud Specialist @ Niveus Solutions (2026 – present)"],
-                ["💻", "DevOps Engineer @ Cloudframe (2023 – 2026) — Jenkins, Docker, Azure"],
+                ["⚙", "GCP Cloud Solution Architect @ Niveus Solutions (2026 – present)"],
+                ["💻", "DevOps Engineer @ Cloudframe (2023 – 2026) — CI/CD, Java microservices, Azure"],
                 ["🎓", "MBA in progress @ IIT Patna (2025 – 2027)"],
                 ["🏛", "B.E. Computer Engineering, NMIT Bengaluru (GPA 9.07 · Springer paper)"],
                 ["🚂", "Internship @ CRIS, Indian Railways — Govt. Java deployments"],

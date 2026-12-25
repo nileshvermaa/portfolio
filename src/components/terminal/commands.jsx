@@ -69,7 +69,7 @@ const WhoamiOutput = () => (
     </Row>
     <Sep />
     {[
-      ["role", "Cloud Specialist / Solutions Architect"],
+      ["role", "GCP Cloud Solution Architect"],
       ["company", "Niveus Solutions"],
       ["location", "India"],
       ["status", "taking on cloud architecture challenges"],
@@ -92,13 +92,13 @@ const AboutOutput = () => (
       <Accent>Nilesh Verma</Accent>
     </Row>
     <Row>
-      <Dim>Cloud Specialist / Solutions Architect @ Niveus Solutions</Dim>
+      <Dim>GCP Cloud Solution Architect @ Niveus Solutions</Dim>
     </Row>
     <Row>&nbsp;</Row>
     <Row className="max-w-xl leading-relaxed">
       Passionate about designing scalable cloud architectures that solve real
       business problems. I bridge the gap between infrastructure engineering and
-      solutions architecture — turning complex multi-cloud requirements into
+      solutions architecture — turning complex business requirements into
       elegant, cost-optimized, production-grade systems.
     </Row>
     <Row>&nbsp;</Row>
@@ -414,7 +414,7 @@ const ManOutput = () => (
     <Row>
       <Dim>NAME</Dim>
     </Row>
-    <Row>{"       "}nilesh — cloud specialist and solutions architect</Row>
+    <Row>{"       "}nilesh — GCP Cloud Solution Architect</Row>
     <Row>&nbsp;</Row>
     <Row>
       <Dim>SYNOPSIS</Dim>

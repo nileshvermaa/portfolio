@@ -9,7 +9,7 @@
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-3-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-00ff00)](./LICENSE)
 
-**Retro hacker-aesthetic personal portfolio of [Nilesh Verma](https://nileshvermaaresume.vercel.app/) — Cloud Specialist / Solutions Architect @ Niveus Solutions.**
+**Retro hacker-aesthetic personal portfolio of [Nilesh Verma](https://nileshvermaaresume.vercel.app/) — GCP Cloud Solution Architect @ Niveus Solutions.**
 
 [**🌐 Live Demo →**](https://nileshvermaaresume.vercel.app/)
 

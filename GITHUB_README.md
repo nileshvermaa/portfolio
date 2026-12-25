@@ -5,7 +5,7 @@
 
 <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• ANIMATED TYPING â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=28&duration=2000&pause=800&color=00FF00&background=00000000&center=true&vCenter=true&multiline=true&width=700&height=100&lines=%24+whoami+%E2%86%92+Nilesh+Verma;Cloud+Specialist+%40+Niveus+Solutions+%F0%9F%87%AE%F0%9F%87%B3;AWS+%7C+GCP+%7C+Azure+%7C+K8s+%7C+Terraform;%3E_+Available+for+senior+cloud+architect+roles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=28&duration=2000&pause=800&color=00FF00&background=00000000&center=true&vCenter=true&multiline=true&width=700&height=100&lines=%24+whoami+%E2%86%92+Nilesh+Verma;GCP+Cloud+Solution+Architect+%40+Niveus+Solutions+%F0%9F%87%AE%F0%9F%87%B3;AWS+%7C+GCP+%7C+Azure+%7C+K8s+%7C+Terraform;%3E_+Available+for+senior+cloud+architect+roles" alt="Typing SVG" />
 </p>
 
 <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• SOCIAL BADGES â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
@@ -34,7 +34,7 @@
 â”œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¤
 â”‚                                                             â”‚
 â”‚  Name     â–¶  Nilesh Verma                                   â”‚
-â”‚  Role     â–¶  Cloud Specialist / Solutions Architect         â”‚
+â”‚  Role     â–¶  GCP Cloud Solution Architect                   â”‚
 â”‚  Company  â–¶  Niveus Solutions                               â”‚
 â”‚  Location â–¶  India ðŸ‡®ðŸ‡³                                     â”‚
 â”‚  Focus    â–¶  AWS Â· GCP Â· Azure Â· K8s Â· Terraform Â· DevOps  â”‚

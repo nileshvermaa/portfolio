@@ -62,7 +62,7 @@ function AssetLab({ action }) {
     return () => node.removeEventListener("change", syncFromTap, true);
   }, []);
 
-  const pick = (next) => { setIndex(next); setActive(["on"]); };
+  const pick = (next) => { setIndex(next); setActive(assets[next].start ?? ["on"]); };
   const toggle = (key) => setActive((now) => (now.includes(key) ? now.filter((item) => item !== key) : [...now, key]));
 
   return (

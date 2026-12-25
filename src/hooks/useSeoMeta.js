@@ -12,7 +12,7 @@ export function useSeoMeta({ title, description, path = "" }) {
   useEffect(() => {
     const fullTitle = title
       ? `${title} | ${SITE_NAME}`
-      : `${SITE_NAME} // Cloud Specialist / Solutions Architect`;
+      : `${SITE_NAME} // GCP Cloud Solution Architect`;
     const url = `${BASE_URL}${path}`;
 
     document.title = fullTitle;

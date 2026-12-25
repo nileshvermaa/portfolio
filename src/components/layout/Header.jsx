@@ -166,7 +166,7 @@ const Header = () => {
         <div className="flex items-center gap-2">
           <span aria-hidden="true">▣</span>
           <Link to="/" className="font-bold no-underline text-retro-chrome-fg">
-            NILESH.SYS — Cloud Specialist // Solutions Architect
+            NILESH.SYS — GCP Cloud Solution Architect
           </Link>
         </div>
         <div className="font-mono" aria-hidden="true">[_] [□] [×]</div>

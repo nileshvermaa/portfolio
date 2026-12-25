@@ -230,8 +230,8 @@ function HeroBio() {
         >
           <motion.img src="/template/hero-star.png" alt="" className="hero-screen__star" variants={{ hidden: { opacity: 0, y: 30 }, show: { opacity: 1, y: 0, transition: { duration: 0.8, ease: EASE } } }} />
           <motion.h1 variants={{ hidden: { opacity: 0, y: 30 }, show: { opacity: 1, y: 0, transition: { duration: 0.8, ease: EASE } } }}>
-            <span>Cloud</span>
-            <span>Specialist</span>
+            <span>GCP Cloud</span>
+            <span>Architect</span>
           </motion.h1>
           <motion.img src="/template/hero-bolt.png" alt="" className="hero-screen__bolt" variants={{ hidden: { opacity: 0, y: 30, rotate: 16 }, show: { opacity: 1, y: 0, rotate: 16, transition: { duration: 0.8, ease: EASE } } }} />
           <div className="hero-screen__meta">
@@ -244,12 +244,12 @@ function HeroBio() {
           <div className="bio-screen__left">
             <h2>Hey!</h2>
             <p>
-              I'm Nilesh, a cloud specialist based in India, currently building multi-cloud landing zones and migration systems at Niveus Solutions.
+              I'm Nilesh, a GCP Cloud Solution Architect based in India. At Niveus Solutions I turn business requirements into Google Cloud architectures, landing zones and migration plans.
             </p>
           </div>
           <div className="bio-screen__right">
             <p>
-              I design production infrastructure across AWS, GCP, Azure, Kubernetes, Terraform, and CI/CD platforms. My work sits between operator detail and architecture clarity: reliable systems, clean handoffs, and platforms teams can actually run.
+              I came to architecture from building: Java microservices, CI/CD pipelines and platforms on Docker and Kubernetes. I lead with Google Cloud and know AWS and Azure. My work sits between operator detail and architecture clarity: reliable systems, clean handoffs, and platforms teams can actually run.
             </p>
             <a className="mp-pill mp-pill-dark" href="#contact">
               Get Started
@@ -306,7 +306,7 @@ function QuoteSection() {
 
 function Services() {
   const services = useMemo(() => [
-    { title: "Cloud Architecture", tags: ["AWS", "GCP", "Azure"] },
+    { title: "Google Cloud Architecture", tags: ["Scoping", "Landing Zones", "Migration"] },
     { title: "Platform Automation", tags: ["Terraform", "Kubernetes", "Docker"] },
     { title: "CI/CD Systems", tags: ["Jenkins", "Groovy", "Pipelines"] },
     { title: "Frontend Delivery", tags: ["React", "Performance", "Responsive Layouts"] },
@@ -606,7 +606,7 @@ function Home() {
 
   useSeoMeta({
     title: "Nilesh Verma",
-    description: "Nilesh Verma - Cloud Specialist and Solutions Architect designing multi-cloud landing zones, DevOps platforms, and production systems.",
+    description: "Nilesh Verma - GCP Cloud Solution Architect designing Google Cloud landing zones, migrations, DevOps platforms, and production systems.",
     path: location.pathname,
   });
 

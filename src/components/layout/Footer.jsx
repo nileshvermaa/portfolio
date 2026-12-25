@@ -18,7 +18,7 @@ const Footer = () => {
       {/* Marquee row */}
       <div className="overflow-hidden border-b-2 border-retro-border-dark bg-retro-bg-alt">
         <div className="retro-marquee py-1 text-retro-accent font-mono text-sm">
-          ★ NILESH.SYS v4.0 ★ Cloud Specialist @ Niveus Solutions ★ AWS / GCP / Azure / K8s / Terraform ★
+          ★ NILESH.SYS v4.0 ★ GCP Cloud Solution Architect @ Niveus Solutions ★ GCP / AWS / Azure / K8s / Terraform ★
           available for senior cloud architect roles ★ type `sudo hire-me` in the terminal ★
         </div>
       </div>
