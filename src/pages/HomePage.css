@@ -207,6 +207,7 @@
 .hero-bio__text-layer {
   position: absolute;
   inset: 0;
+  overflow-x: clip; /* the tilted bolt reaches past the screen edge */
   z-index: 2;
 }
 
@@ -858,7 +859,7 @@
 
 .contact__grid {
   display: grid;
-  grid-template-columns: 640px 500px;
+  grid-template-columns: minmax(0, 640px) 500px;
   align-items: start;
   justify-content: space-between;
   gap: 40px;
@@ -1172,7 +1173,7 @@
 @media (max-width: 900px) {
   .hero-screen h1 {
     top: 28vh;
-    font-size: clamp(4rem, 16vw, 8rem);
+    font-size: min((100vw - 48px) / 6.1, 8rem); /* SPECIALIST is about 6.1em wide */
   }
 
   .hero-screen__star { left: 4px; top: 22vh; width: 92px; height: 92px; }
