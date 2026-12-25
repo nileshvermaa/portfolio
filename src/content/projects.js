@@ -14,6 +14,39 @@
 
 export const projects = [
   {
+    slug: "3d-website-assets",
+    title: "3D Website Assets",
+    filename: "3d-assets.html",
+    description:
+      "Realistic, interactive 3D pieces for any website, from a jet engine to an open ocean. Each one is a single HTML tag.",
+    details: `A growing series of 3D pieces that run live in the browser:
+- 17 pieces so far: cars, planets, and original objects such as a skeleton watch, a data centre and a jet engine.
+- Every piece responds to visitors: start the engine, open the cowl, take the watch apart.
+- Works on any site as one HTML tag, with no framework needed.
+- Pauses when off-screen and respects reduced-motion settings.`,
+    link: "https://github.com/nileshvermaa/website-templates/tree/3d-assets",
+    demo: "https://nileshvermaa.github.io/website-templates/3d-assets/",
+    tech: ["Three.js", "WebGL", "JavaScript"],
+    image: "/projects/3d-assets.webp",
+    accordionItems: [
+      {
+        title: "One tag, any website",
+        content:
+          "Each piece is a web component. Settings such as colour, view and what is switched on are plain HTML attributes.",
+      },
+      {
+        title: "Built in code",
+        content:
+          "The ten newest pieces are modelled entirely in code, with no downloaded models. The cars use credited Creative Commons models, modified.",
+      },
+      {
+        title: "Considerate by default",
+        content:
+          "Rendering stops when a piece leaves the screen, resolution adapts to the device, and visitors who prefer less motion get a still scene.",
+      },
+    ],
+  },
+  {
     slug: "cloudcraft-studio",
     title: "CloudCraft Studio",
     filename: "cloudcraft.app",
@@ -43,6 +76,66 @@ export const projects = [
         title: "Mission mode & scoring",
         content:
           "Scenario-based missions add SLA, budget, and latency constraints. A scoring system rewards architectures that stay resilient and cost-efficient under pressure.",
+      },
+    ],
+  },
+  {
+    slug: "living-island",
+    title: "Living Island",
+    filename: "living-island.exe",
+    description:
+      "A 3D village that lives on your Windows wallpaper and carries on by itself. Click it and it opens into a full village-building game, also playable in the browser.",
+    details: `Living Island is a desktop toy and a strategy game in one:
+- Villagers have names, ages, traits and families. They gather, build, grow old and have children.
+- Day and night, four seasons, weather and wildlife change the island as you watch.
+- Progress through four ages, settle three more islands and trade between them.
+- Earthquakes, eruptions, wildfires and floods give a warning, so you can prepare.`,
+    link: "https://github.com/nileshvermaa/dynamic-island",
+    demo: "https://dynamic-island-liart.vercel.app",
+    tech: ["Three.js", "Electron", "JavaScript"],
+    image: "/projects/living-island.webp",
+    accordionItems: [
+      {
+        title: "Lives on the wallpaper",
+        content:
+          "An Electron window is placed on the Windows 11 desktop through native Windows calls. The same game also builds as a web page.",
+      },
+      {
+        title: "Rules separate from drawing",
+        content:
+          "The simulation knows nothing about graphics, so resources, families, disasters and trade are covered by automated tests without opening a window.",
+      },
+      {
+        title: "Sound made in code",
+        content: "All music and effects are generated while the game runs, with no audio files.",
+      },
+    ],
+  },
+  {
+    slug: "arrakis-the-crossing",
+    title: "Arrakis: The Crossing",
+    filename: "arrakis.html",
+    description:
+      "An endless desert run in the browser, inspired by Dune. Break your stride, guard your water, and do not let the worm hear you.",
+    details: `A fan-made 3D game that plays with a keyboard or by swiping on a phone:
+- Running in a straight line draws the worm, so every stretch is a choice.
+- Five regions, a full day and night cycle, and a story told in chapters.
+- Five characters with their own strengths, abilities and weaknesses.
+- Hook the worm at the right moment and you can ride it.`,
+    link: "https://github.com/nileshvermaa/dune",
+    demo: "https://dune-arakkis.vercel.app",
+    tech: ["Three.js", "JavaScript", "Vite"],
+    image: "/projects/arrakis.webp",
+    accordionItems: [
+      {
+        title: "A generated desert",
+        content:
+          "Terrain, scenery and music are generated while you play. A few credited CC0 textures and an animation set complete it.",
+      },
+      {
+        title: "Tuned through data",
+        content:
+          "Difficulty, power-ups, characters, regions and story live in separate content files, with unit tests on difficulty and content.",
       },
     ],
   },

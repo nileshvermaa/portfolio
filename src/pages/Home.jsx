@@ -334,7 +334,7 @@ function Services() {
 }
 
 function Projects() {
-  const featured = projects.slice(0, 4);
+  const featured = projects.slice(0, 6);
   return (
     <section className="works" id="works">
       <div className="section-wrap">
